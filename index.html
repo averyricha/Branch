@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Branch &amp; Bound</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><h1>Branch &amp; Bound</h1></header>
+    <section aria-labelledby="problem">
+      <h2 id="problem">Assignment problem</h2>
+      <p><strong>Maximize</strong> z = 8x₁ + 11x₂</p>
+      <p>5x₁ + 7x₂ ≤ 40<br>4x₁ + 2x₂ ≤ 24</p>
+      <p>x₁ and x₂ are nonnegative integers.</p>
+      <div class="controls">
+        <button id="solve" type="button">Solve all</button>
+        <button id="next" type="button">Next step</button>
+        <button id="reset" type="button" disabled>Reset</button>
+      </div>
+      <p id="progress" role="status"></p>
+    </section>
+    <section aria-labelledby="relaxation">
+      <h2 id="relaxation">Root LP relaxation</h2>
+      <p id="root-lp">—</p>
+    </section>
+    <section aria-labelledby="result">
+      <h2 id="result">Result</h2>
+      <p id="output" role="status">—</p>
+    </section>
+    <section aria-labelledby="tree-heading">
+      <h2 id="tree-heading">Search tree</h2>
+      <div id="tree"></div>
+      <p id="node-detail" aria-live="polite">Select a node to inspect it.</p>
+    </section>
+  </main>
+</body>
+</html>
